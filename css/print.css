@@ -1,0 +1,100 @@
+/* ==========================================================================
+   PRINT / SAVE-AS-PDF CV STYLESHEET
+   Generates a crisp, privacy-safe Swiss editorial CV directly from /about
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.55in 0.6in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #333333 !important;
+    font-size: 9.5pt;
+    line-height: 1.45;
+  }
+
+  .site-header {
+    position: static !important;
+    border-bottom: 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .header-inner {
+    padding: 0 0 0.75rem !important;
+  }
+
+  .header-controls,
+  .site-footer,
+  .cv-toolbar,
+  .no-print,
+  .lightbox-overlay {
+    display: none !important;
+  }
+
+  main#app {
+    padding: 0.5rem 0 0 !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .palette-bar {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .section-header {
+    border-bottom: 1.25pt solid #BF6B3F !important;
+    margin-bottom: 0.6rem !important;
+    padding-bottom: 0.2rem !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .section-block {
+    margin-bottom: 1.25rem !important;
+    break-inside: avoid;
+  }
+
+  .about-top-grid {
+    grid-template-columns: 1fr 1.65fr !important;
+    gap: 1.25rem !important;
+    margin-bottom: 1.35rem !important;
+  }
+
+  .skills-matrix {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 0.6rem !important;
+  }
+
+  .cv-row {
+    grid-template-columns: 1.25fr 85px 1.45fr !important;
+    padding: 0.22rem 0 !important;
+    font-size: 8.75pt !important;
+  }
+
+  .references-note {
+    background: #F6F3F5 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-contact-strip {
+    display: flex !important;
+    justify-content: space-between;
+    font-size: 8.5pt;
+    color: #555759;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.5pt solid #DDD;
+  }
+}
+
+.print-contact-strip {
+  display: none;
+}

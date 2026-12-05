@@ -1,0 +1,5 @@
+# Keep raw source PDF (containing private street address/phone/reference emails) out of public deploys
+CONTEXT/
+.DS_Store
+__pycache__/
+*.pyc

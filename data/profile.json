@@ -1,0 +1,186 @@
+{
+  "name": "CARL MADISON BURGIN",
+  "shortName": "Carl Burgin",
+  "tagline": [
+    "MAKER",
+    "MUSICIAN",
+    "ARTIST",
+    "CREATIVE TECHNOLOGIST"
+  ],
+  "headline": "Multimedia artist, instrument builder, and creative technologist working at the intersection of music technology, mechanical engineering, and product design.",
+  "location": "Eagle Rock / Los Angeles, CA",
+  "email": "carlburgin@gmail.com",
+  "availability": "Available for creative technology consulting, custom fabrication, product design commissions, sound design, and private music production / synthesis instruction.",
+  "bio": [
+    "Carl Madison Burgin is a multimedia artist and creative technologist working at the intersection of music technology, mechanical engineering, and product design. He holds an MFA in Music Technology from the California Institute of the Arts, with a thesis focused on developing mechatronic acoustic synthesizers.",
+    "His experience includes work as an adjunct professor, high school instructor, commercial composer, sound designer, electronic musician, and fine art technology consultant. Across these roles, he has developed strong skills in project management, procedure definition, and creative problem solving within interdisciplinary creative and technical environments.",
+    "He has also worked as a video editor, graphic designer, and record label head, managing complex creative projects from concept through execution. Driven by a passion for experimentation and innovation, Carl thrives on developing new techniques, refining processes, and pushing the boundaries of his craft."
+  ],
+  "skills": [
+    {
+      "category": "Audio",
+      "accent": "terracotta",
+      "items": [
+        "composition",
+        "recording",
+        "mixing",
+        "audio clean-up",
+        "synthesis",
+        "sound design",
+        "mastering",
+        "live electronics",
+        "djing",
+        "circuit design"
+      ]
+    },
+    {
+      "category": "Visual",
+      "accent": "sand",
+      "items": [
+        "graphic design",
+        "product design",
+        "video editing",
+        "video synthesis"
+      ]
+    },
+    {
+      "category": "Physical",
+      "accent": "sage",
+      "items": [
+        "pcb design",
+        "soldering",
+        "pcb milling",
+        "cnc milling",
+        "machining",
+        "arc welding",
+        "fcaw welding",
+        "brazing",
+        "metal shaping",
+        "cymbal smithing",
+        "carpentry"
+      ]
+    },
+    {
+      "category": "Software",
+      "accent": "blue",
+      "items": [
+        "autodesk eagle",
+        "adobe suite",
+        "fusion 360",
+        "ableton live",
+        "apple logic",
+        "protools",
+        "izotope rx",
+        "ni reaktor",
+        "max msp",
+        "arduino",
+        "processing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "organization": "DIFFICULT MEDIA",
+      "descriptor": "art & design",
+      "period": "2023 – 2026",
+      "roles": ["fabricator", "product designer", "sales"]
+    },
+    {
+      "organization": "PRIVATE INSTRUCTION",
+      "descriptor": "online & in-person",
+      "period": "2022 – 2026",
+      "roles": ["synthesis", "production", "composition"]
+    },
+    {
+      "organization": "CREATIVE PROGRAMMER",
+      "descriptor": "freelance",
+      "period": "2014 – 2025",
+      "roles": ["programming for works by artist Matt Copson"]
+    },
+    {
+      "organization": "WILDWOOD SCHOOL",
+      "descriptor": "private high school",
+      "period": "2014 – 2023",
+      "roles": ["music production instructor"]
+    },
+    {
+      "organization": "CALARTS",
+      "descriptor": "private art college",
+      "period": "2014 – 2020",
+      "roles": ["adjunct professor", "production, synthesis, robotics"]
+    },
+    {
+      "organization": "AUDIO POST-PRODUCTION",
+      "descriptor": "freelance",
+      "period": "2014 – 2020",
+      "roles": ["audio mixing", "low quality audio restoration"]
+    },
+    {
+      "organization": "KADENZE",
+      "descriptor": "online education company",
+      "period": "2014 – 2018",
+      "roles": ["composer", "producer", "video editor"]
+    },
+    {
+      "organization": "PROXIMAL RECORDS",
+      "descriptor": "electronic music label",
+      "period": "2009 – 2018",
+      "roles": ["founder", "curator", "musical artist", "designer"]
+    },
+    {
+      "organization": "ENDLESS NOISE",
+      "descriptor": "commercial sound house",
+      "period": "2005 – 2018",
+      "roles": ["composer", "producer", "engineer"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "CALIFORNIA INSTITUTE OF THE ARTS",
+      "period": "2014 – 2016",
+      "degree": "Master of Fine Arts: Music Technology",
+      "note": "Thesis focused on mechatronic acoustic synthesizers"
+    },
+    {
+      "institution": "CALIFORNIA INSTITUTE OF THE ARTS",
+      "period": "2007 – 2011",
+      "degree": "Bachelor of Fine Arts: Music Technology",
+      "note": ""
+    },
+    {
+      "institution": "WILDWOOD SECONDARY SCHOOL",
+      "period": "2003 – 2007",
+      "degree": "High School Diploma",
+      "note": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "display": "linkedin.com/in/carl-burgin",
+      "url": "https://www.linkedin.com/in/carl-burgin"
+    },
+    {
+      "label": "Difficult Media",
+      "display": "difficultmedia.com",
+      "url": "https://difficultmedia.com"
+    },
+    {
+      "label": "Proximal Records",
+      "display": "proximalrecords.bandcamp.com",
+      "url": "https://proximalrecords.bandcamp.com"
+    },
+    {
+      "label": "Sahy Uhns (Bandcamp)",
+      "display": "sahyuhns.bandcamp.com",
+      "url": "https://sahyuhns.bandcamp.com"
+    },
+    {
+      "label": "Spotify",
+      "display": "Sahy Uhns on Spotify",
+      "url": "https://open.spotify.com/search/Sahy%20Uhns"
+    }
+  ],
+  "referencesNote": "Professional references from Endless Noise, Wildwood Secondary School, APEC Fine Art, and CalArts MTIID are available upon request.",
+  "resumePdfPath": ""
+}

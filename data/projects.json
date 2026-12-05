@@ -1,0 +1,556 @@
+{
+  "categories": [
+    {
+      "id": "electronic-mechatronic",
+      "title": "Electromechanical & Electronic Instruments",
+      "shortTitle": "Synths & Mechatronics",
+      "processMeta": "pcb design / digital fabrication / mechatronics",
+      "accent": "terracotta"
+    },
+    {
+      "id": "light-motion",
+      "title": "Light and Motion Installations",
+      "shortTitle": "Light & Motion",
+      "processMeta": "software design / hardware development / interface design",
+      "accent": "blue"
+    },
+    {
+      "id": "instruments-cymbals",
+      "title": "Acoustic & Electric Instruments / Cymbal Smithing",
+      "shortTitle": "Instruments & Cymbals",
+      "processMeta": "carpentry / metal working / machining / smithing",
+      "accent": "sage"
+    },
+    {
+      "id": "product-design",
+      "title": "Product Design",
+      "shortTitle": "Product Design",
+      "processMeta": "fabrication / digital fabrication / finish",
+      "accent": "sand"
+    },
+    {
+      "id": "mechanical-engineering",
+      "title": "Mechanical Engineering",
+      "shortTitle": "Mechanical Engineering",
+      "processMeta": "mechanical design / fabrication / body finish / paint",
+      "accent": "charcoal"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "honey-badger",
+      "title": "Honey Badger",
+      "credit": "DIFFICULT MEDIA",
+      "category": "electronic-mechatronic",
+      "subcategory": "Electromechanical Instruments",
+      "subtitle": "experimental electro-acoustic synthesizer",
+      "role": "concept, electronics, design & fabrication",
+      "tags": ["PCB Design", "Mechatronics", "MIDI", "Synthesizer", "Difficult Media"],
+      "featured": true,
+      "darkBackdrop": false,
+      "summary": "An 8-voice electromechanical acoustic synthesizer powered by 'relay oscillators,' Art Deco structural PCBs, and a 1970s hi-fi-inspired handcrafted wooden case.",
+      "description": "Honey Badger bridges acoustic vibration and electronic control through eight polyphonic relay oscillator voices. Custom Art Deco-inspired printed circuit boards double as structural relay housings with built-in connectivity light visualization, delivering extensive MIDI control and a broad, nonlinear timbral palette housed in a handcrafted 1970s hi-fi-inspired wooden cabinet.",
+      "specs": [
+        "Electromechanical Acoustic Synthesizer",
+        "8-Voice \"Relay Oscillator\" Polyphony",
+        "Extensive MIDI Functionality",
+        "Art Deco-Inspired PCB Design",
+        "Structural PCB Relay Housings",
+        "Relay Connectivity Light Visualization",
+        "Broad Timbral Range and Nonlinear Behaviors",
+        "1970s Hi-Fi-Inspired Handcrafted Wooden Case"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/honey-badger/01-front-hero.jpg", "caption": "Front elevation showing handcrafted wooden chassis, panel controls, and exposed relay assembly" },
+        { "type": "image", "src": "assets/projects/honey-badger/02-angle-relays.jpg", "caption": "Three-quarter view of the structural PCB relay housings" },
+        { "type": "image", "src": "assets/projects/honey-badger/03-top-pcb.jpg", "caption": "Overhead view of Art Deco-inspired PCB layout and wiring" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "slide-organ",
+      "title": "Slide Organ (Single Voice Prototype)",
+      "credit": "DIFFICULT MEDIA",
+      "category": "electronic-mechatronic",
+      "subcategory": "Electromechanical Instruments",
+      "subtitle": "electromechanical slide pipe organ",
+      "role": "research, design & fabrication",
+      "tags": ["Mechatronics", "Robotics", "Acoustic Synthesis", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Single-voice prototype for a mechatronic slide pipe organ featuring continuous real-time pitch control, stepper-driven slides, and per-voice air actuation.",
+      "description": "Developed as an electromechanical acoustic research platform, the Slide Organ prototype pairs a variable-speed DC air pump with per-voice solenoid air actuation, servo-controlled pressure regulation, and a stepper-driven slide mechanism with closed-loop position feedback for continuous real-time intonation and polyphonic glissando capability.",
+      "specs": [
+        "Mechatronic Slide Pipe Organ",
+        "Continuous Real-Time Pitch Control",
+        "Polyphonic Glissando Capability",
+        "Variable-Speed DC Air Pump",
+        "Per-Voice Solenoid Air Actuation",
+        "Per-Voice Servo Pressure Control",
+        "Stepper-Driven Slide Position",
+        "Position Feedback Intonation"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/slide-organ/01-prototype.jpg", "caption": "Single-voice electromechanical slide pipe organ prototype with control module" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "pocket-synthesizer",
+      "title": "Pocket Synthesizer",
+      "credit": "DIFFICULT MEDIA",
+      "category": "electronic-mechatronic",
+      "subcategory": "Electronic Instruments",
+      "subtitle": "pocket hybrid synthesizer",
+      "role": "design & fabrication",
+      "tags": ["PCB Design", "Teensy", "Analog Synth", "MIDI", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Pocket-sized hybrid monophonic synthesizer combining Teensy 3.2 MIDI-over-USB control, AD9833 waveform generation, and vactrol-based analog filtering.",
+      "description": "A compact hybrid monophonic synthesizer engineered on a custom pocket-sized PCB. Digital waveform generation via an AD9833 and full MIDI CC control over USB (powered by a Teensy 3.2) feed a snappy, vactrol-driven analog signal path and lowpass filter.",
+      "specs": [
+        "Prototype Hybrid Monophonic Synthesizer",
+        "Pocket-Sized PCB Design",
+        "MIDI-over-USB Control via Teensy 3.2",
+        "Full Parameter Control Through MIDI CC",
+        "AD9833 Waveform Generator",
+        "Pulse-Width, Triangle & Sine Wave Generation",
+        "Analog Signal Path With Lowpass Filter",
+        "Vactrol-Based Circuitry Throughout",
+        "Snappy, Dynamic Sonic Character"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/pocket-synthesizer/01-hero.jpg", "caption": "Assembled Pocket Synthesizer PCB with Teensy 3.2 and rotary controls" },
+        { "type": "image", "src": "assets/projects/pocket-synthesizer/02-board-angle.jpg", "caption": "Component layout and analog vactrol stage detail" },
+        { "type": "image", "src": "assets/projects/pocket-synthesizer/03-pcb-back.jpg", "caption": "Custom trace routing on the underside of the PCB" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "relational-volatility",
+      "title": "Relational Volatility",
+      "credit": "DIFFICULT MEDIA",
+      "category": "electronic-mechatronic",
+      "subcategory": "Electronic Instruments",
+      "subtitle": "experimental sound device",
+      "role": "design & fabrication",
+      "tags": ["Circuit Design", "Chaotic Oscillator", "Sound Art", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "A chaotic oscillator and circuit allegory for intimate relationships, controlled via dual partner-selection switches, LED columns, and situational pressure knobs.",
+      "description": "Relational Volatility is a circuit allegory for intimate relationships, with which users select component partners and explore how they react to the situational pressures that arise as the circuit state changes. The user influences this chaotic oscillator through multiple panel controls: the positions of the vertical lever switches determine the two partners in the relationship, represented by the two columns of colored LEDs, while the knobs determine the factors influencing the relationship. The device produces a wide range of timbres and is particularly suited for rich tonal noise, textural pads, and percussion synthesis.",
+      "specs": [
+        "Chaotic analog oscillator circuit allegory",
+        "Dual vertical lever switches for component partner selection",
+        "Twin multi-color LED state visualization columns",
+        "Continuous rotary controls for situational circuit modulation",
+        "Suited for tonal noise, textural pads, and percussion synthesis"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/relational-volatility/01-hero.jpg", "caption": "Relational Volatility tabletop enclosure with dual LED columns and switches" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "rgb-laser-refractor",
+      "title": "RGB Laser Refractor",
+      "credit": "CARL BURGIN",
+      "category": "light-motion",
+      "subcategory": "Interactive Light Instrument",
+      "subtitle": "RGB laser control, motion control & system framework",
+      "role": "fabrication, circuit design & programming",
+      "tags": ["Laser Optics", "Motion Control", "C++", "Circuit Design", "Interactive"],
+      "featured": true,
+      "darkBackdrop": true,
+      "summary": "Interactive light instrument with three servo-driven pan-and-tilt RGB lasers refracting through glass objects on a motorized platter with joystick state recall.",
+      "description": "RGB Laser Refractor is an interactive light instrument featuring three RGB lasers mounted on servo-driven pan-and-tilt mechanisms aimed at glass objects positioned on a motorized revolving platter. Using a joystick and control interface, the user can manipulate the lasers and platter, select which laser is being controlled, store lighting configurations to a bank of saved states, and enter a state-recall mode where saved states can be navigated and performed with the joystick. As the laser light refracts through the glass forms, it projects shifting patterns onto surrounding surfaces that reveal aspects of the objects' physical geometry, translating three-dimensional glass forms onto two-dimensional surfaces.",
+      "specs": [
+        "Three RGB lasers on servo-driven pan-and-tilt mechanisms",
+        "Motorized revolving platter for glass sculptural objects",
+        "Custom joystick performance interface & laser selection",
+        "Preset bank storage and navigable state-recall performance mode",
+        "Real-time optical refraction mapping 3D glass geometry to 2D surfaces"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/01-glass-head-hero.jpg", "caption": "Refracted RGB laser beams projecting through a glass head sculpture" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/02-red-purple-refraction.jpg", "caption": "Red and violet caustic refraction pattern" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/03-beam-cone.jpg", "caption": "Converging red and blue laser beams striking revolving glass" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/04-horizon-refraction.jpg", "caption": "Horizontal dispersion field across gallery wall" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/05-green-prism.jpg", "caption": "Green and red angular prism projections" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/06-green-beam.jpg", "caption": "Layered green refraction beam study" },
+        { "type": "image", "src": "assets/projects/rgb-laser-refractor/07-crossed-lasers.jpg", "caption": "Intersecting green and violet laser trajectories" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "matt-copson-led-panels",
+      "title": "LED Panels (Matt Copson)",
+      "credit": "MATT COPSON",
+      "category": "light-motion",
+      "subcategory": "Fine Art Technology Consulting",
+      "subtitle": "LED control system & sequencing",
+      "role": "programming",
+      "tags": ["Teensy 4.0", "Arduino C++", "LED Sequencing", "Fine Art Tech"],
+      "featured": true,
+      "darkBackdrop": true,
+      "summary": "Custom Teensy 4.0 RGB LED animation software and physical control interface for artist Matt Copson's three-layer etched frosted-glass lightboxes.",
+      "description": "These works are part of a series by Matt Copson, each consisting of three layers of frosted glass depicting the foreground, middle ground, and background of an image within an aluminum frame lined with RGB LEDs around the edge of each pane. The layered construction allows light to illuminate the etched imagery while concealing the light source itself, creating spatial color mixing and a ghostly three-dimensional depth. To create narrative through shifting light sequences, Carl developed custom software and a physical interface to rapidly interpret the artist's visual instructions and produce timed lighting animations—including specialized dynamic textures such as fire, rain, and lightning—programmed in Arduino-based C++ and deployed on a Teensy 4.0.",
+      "specs": [
+        "Three-layer edge-lit frosted glass spatial color mixing",
+        "Custom Arduino-based C++ firmware deployed on Teensy 4.0",
+        "Physical control interface for rapid artist-directed cue creation",
+        "Timed narrative lighting sequences across independent depth planes",
+        "Procedural lighting effects mimicking fire, rain, and lightning"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/01-panel-tree.jpg", "caption": "Three-layer frosted glass LED panel showing warm-to-cool depth separation" },
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/02-panel-blue.jpg", "caption": "Blue-lit floral silhouette across layered etched glass" },
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/03-panel-green.jpg", "caption": "Green and crimson spatial color mixing sequence" },
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/04-panel-fence.jpg", "caption": "Layered chain-link foreground over illuminated foliage" },
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/05-closeup-blue.jpg", "caption": "Macro detail of etched frosted glass edge illumination" },
+        { "type": "image", "src": "assets/projects/matt-copson-led-panels/06-closeup-fence.jpg", "caption": "Macro detail showing multi-plane chromatic separation" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "enlivening-sequence",
+      "title": "Enlivening Sequence (Siheun Kim)",
+      "credit": "SIHEUN KIM",
+      "category": "light-motion",
+      "subcategory": "Robotic Sculpture Installation",
+      "subtitle": "omnidirectional spatial sensing & responsive motion",
+      "role": "programming & circuit design",
+      "tags": ["Robotics", "Teensy 4.0", "Circuit Design", "C++", "Fine Art Tech"],
+      "featured": false,
+      "darkBackdrop": true,
+      "summary": "Autonomous motion, six-photoresistor spatial sensing, personality firmware, and internal circuitry for Siheun Kim's roaming glowing epoxy robotic sculptures.",
+      "description": "Siheun Kim's Enlivening Sequence consists of a group of glowing, snail-like robotic sculptures that slowly roam throughout the gallery space. Cast in semi-translucent epoxy, each robot uses six photoresistors to sense both one another and the reflection of their own light off surrounding surfaces, allowing their movement to be shaped by environmental interaction and individually programmed behavioral traits. Carl programmed the motion, sensing, and personality framework in Arduino-based C++ using a Teensy 4.0, in addition to designing the internal circuitry that drives the sculptures' autonomous behavior.",
+      "specs": [
+        "Six-photoresistor omnidirectional light & reflection sensing array",
+        "Individually programmed autonomous behavioral & personality traits",
+        "Arduino-based C++ motion and sensing framework on Teensy 4.0",
+        "Custom internal drive and sensing circuitry housed inside translucent epoxy"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/enlivening-sequence/01-gallery-group.jpg", "caption": "Group of autonomous epoxy sculptures roaming in darkened gallery space" },
+        { "type": "image", "src": "assets/projects/enlivening-sequence/02-sculpture-closeup.jpg", "caption": "Close-up of cast semi-translucent epoxy form illuminated from within" },
+        { "type": "image", "src": "assets/projects/enlivening-sequence/03-floor-roaming.jpg", "caption": "Interactive floor choreography driven by mutual light sensing" },
+        { "type": "image", "src": "assets/projects/enlivening-sequence/04-wall-glow.jpg", "caption": "Sculpture detecting reflected glow off adjacent gallery wall" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "4-string-banjo",
+      "title": "4 String Banjo",
+      "credit": "CARL BURGIN",
+      "category": "instruments-cymbals",
+      "subcategory": "Acoustic & Electric Instruments",
+      "subtitle": "handcrafted — magnetic swappable fretboards",
+      "role": "carpentry / metal working / machining",
+      "tags": ["Luthier", "Carpentry", "Metalwork", "Acoustic Instrument"],
+      "featured": true,
+      "darkBackdrop": false,
+      "summary": "Scratch-built double-headed 4-string banjo featuring interchangeable magnetically mounted fretboards for fretted, fretless, and alternative tunings.",
+      "description": "The banjo was built from scratch and features interchangeable, magnetically mounted fretboards, enabling standard, fretless, and alternative tuning configurations. The banjo is double-headed, allowing for different head tuning configurations and greater control of resonance and timbre. A later version also includes a head-fabricated tremolo.",
+      "specs": [
+        "Built completely from scratch",
+        "Magnetically mounted interchangeable fretboards (standard, fretless, microtonal/alternate)",
+        "Double-headed drum design for customizable resonance and timbre",
+        "Later iteration incorporates a custom head-fabricated tremolo"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/4-string-banjo/01-front.jpg", "caption": "Full front view of scratch-built 4-string banjo" },
+        { "type": "image", "src": "assets/projects/4-string-banjo/02-body-detail.jpg", "caption": "Close-up of double-headed rim hardware and wooden bridge assembly" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "8-string-tenor-guitar",
+      "title": "8 String Tenor Guitar",
+      "credit": "CARL BURGIN",
+      "category": "instruments-cymbals",
+      "subcategory": "Acoustic & Electric Instruments",
+      "subtitle": "repair, bridge design & 8-string conversion",
+      "role": "carpentry / luthier restoration",
+      "tags": ["Luthier", "Restoration", "Carpentry", "Acoustic Instrument"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Structural reconstruction and 8-string conversion of a damaged 1960s Harmony four-string tenor guitar with newly designed bridge and pickguard.",
+      "description": "The eight-string tenor guitar is a reconstruction of a 1960s Harmony four-string tenor guitar, originally acquired without a bridge and with significant body damage. The instrument required extensive internal structural repair, along with a newly designed custom bridge and pickguard engineered to support the doubled string courses.",
+      "specs": [
+        "Reconstructed from a damaged 1960s Harmony 4-string tenor guitar",
+        "Extensive internal bracing and structural body restoration",
+        "Custom-designed 8-string bridge and handcrafted pickguard",
+        "Converted from 4-string to 8-string doubled-course configuration"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/8-string-tenor-guitar/01-front.jpg", "caption": "Restored 1960s Harmony converted to 8-string tenor guitar" },
+        { "type": "image", "src": "assets/projects/8-string-tenor-guitar/02-body-detail.jpg", "caption": "Detail of newly designed bridge, pickguard, and refinished body" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "3-bender-lap-steel",
+      "title": "3-Bender Lap Steel Guitar",
+      "credit": "CARL BURGIN",
+      "category": "instruments-cymbals",
+      "subcategory": "Acoustic & Electric Instruments",
+      "subtitle": "handcrafted custom bender tailpiece",
+      "role": "machining / metal working / carpentry",
+      "tags": ["Luthier", "Machining", "Metalwork", "Electric Instrument"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Custom lap steel guitar equipped with a hand-fabricated three-bender tailpiece for independent preset pitch bending on the top three strings.",
+      "description": "The lap steel was developed from a mini guitar body and neck, which were reshaped and refinished. The electronics and much of the hardware were replaced, the action was raised, and a custom pickguard was fabricated. A custom three-bender tailpiece was designed and hand-fabricated, allowing independent pitch bending of the first, second, and third strings to preset intervals, in a manner similar to a pedal steel.",
+      "specs": [
+        "Reshaped and refinished mini guitar body and neck with raised lap-steel action",
+        "Upgraded electronics, hardware, and custom-fabricated pickguard",
+        "Hand-fabricated 3-bender mechanical tailpiece",
+        "Independent preset-interval pitch bending on strings 1, 2, and 3"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/3-bender-lap-steel/01-front.jpg", "caption": "Full view of refinished lap steel with custom pickguard and bender tailpiece" },
+        { "type": "image", "src": "assets/projects/3-bender-lap-steel/02-bender-detail.jpg", "caption": "Close-up of hand-fabricated three-lever bender mechanism" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "cymbal-smithing",
+      "title": "Cymbal Smithing Series",
+      "credit": "CARL BURGIN",
+      "category": "instruments-cymbals",
+      "subcategory": "Cymbal Smithing",
+      "subtitle": "20\" Stainless Ride · 18\" B8 Bronze Crash/Ride · 16\" Brass Crash",
+      "role": "hand-hammered, lathed & proprietary patina",
+      "tags": ["Cymbal Smithing", "Metalworking", "Metallurgy", "Chemical Patina"],
+      "featured": true,
+      "darkBackdrop": false,
+      "summary": "Hand-hammered, lathed, heat-treated, and chemically patinated cymbals crafted from stainless steel, B8 bronze, and brass on a custom-built cymbal lathe.",
+      "description": "Cymbal smithing involves hammering, lathing, heat treating, and chemical processing. Carl focuses on developing techniques that highlight the unique sonic qualities of less common or 'consumer-grade' alloys, including steel, stainless steel, B8 bronze, brass, and nickel silver. Extensive chemical experimentation led to chemically cladding copper onto stainless steel, enabling traditional copper-alloy patina methods across stainless steel for a wide spectrum of surface colors. Developing this practice also involved designing and building a custom cymbal lathe from scratch.",
+      "specs": [
+        "20\" Stainless Steel Ride — hand-hammered, lathed, copper-clad proprietary patina",
+        "18\" B8 Bronze Crash/Ride — hand-hammered & lathed, proprietary patina",
+        "16\" Brass Crash — hand-hammered, lathed & patinated",
+        "Custom-designed and fabricated cymbal lathe",
+        "Proprietary copper-cladding process allowing color patinas on stainless steel"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/cymbal-smithing/01-stainless-20-ride.jpg", "caption": "20\" Stainless Steel Ride — hand-hammered, lathed, copper-clad proprietary patina" },
+        { "type": "image", "src": "assets/projects/cymbal-smithing/02-b8-bronze-18-crash-ride.jpg", "caption": "18\" B8 Bronze Crash/Ride — hand-hammered & lathed, proprietary patina" },
+        { "type": "image", "src": "assets/projects/cymbal-smithing/03-brass-16-crash.jpg", "caption": "16\" Brass Crash — hand-hammered, lathed & patinated" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "fireplace-screen",
+      "title": "Fireplace Screen",
+      "credit": "DIFFICULT MEDIA",
+      "category": "product-design",
+      "subcategory": "Commissioned Metalwork",
+      "subtitle": "blued recycled steel",
+      "role": "designed & handmade",
+      "tags": ["Welding", "Metalwork", "Commission", "Furniture", "Difficult Media"],
+      "featured": true,
+      "darkBackdrop": false,
+      "summary": "Commissioned Mid-Century Modern fireplace screen crafted from blued recycled steel with an architectural floating vertical hinge rod.",
+      "description": "This commissioned fireplace screen was designed around the client's Mid-Century Modern fireplace. The design integrates the geometry of the existing hearth, Craftsman woodwork elements throughout the home, and the industrial character of the surrounding furniture. Constructed primarily from recycled steel finished in gunmetal blued steel, a signature detail is the floating vertical rectangular rod captured inside the hinge mechanism.",
+      "specs": [
+        "Custom commission tailored to a Mid-Century Modern hearth",
+        "Fabricated primarily from recycled steel with gunmetal blued finish",
+        "Floating vertical rectangular rod captured within the hinge assembly",
+        "Harmonizes Mid-Century Modern, Craftsman, and industrial details"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/fireplace-screen/01-installed-wide.jpg", "caption": "Installed fireplace screen showing wrap-around corner architecture" },
+        { "type": "image", "src": "assets/projects/fireplace-screen/02-front-view.jpg", "caption": "Front elevation in gunmetal blued steel" },
+        { "type": "image", "src": "assets/projects/fireplace-screen/03-corner-angle.jpg", "caption": "Corner angle highlighting hinged panel and brick masonry integration" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "stackable-coasters",
+      "title": "Stackable Coasters",
+      "credit": "DIFFICULT MEDIA",
+      "category": "product-design",
+      "subcategory": "CNC Product Design",
+      "subtitle": "walnut | brass | aluminum",
+      "role": "designed & CNC milled",
+      "tags": ["CNC Milling", "Fusion 360", "Product Design", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Precision CNC-milled set of three nesting coasters in waxed walnut, polished brass, and chemically textured aluminum.",
+      "description": "The stackable coasters were produced in three materials—waxed walnut, polished brass, and textured aluminum—and packaged as a set of three. Much of the design process focused on refining CNC cutting paths to achieve clean cuts with minimal tool marks, ensuring a precise nesting fit when stacked while reducing post-machining finishing. The interior of the aluminum coaster was chemically treated after machining to create a textured matte finish contrasting with its polished exterior rim.",
+      "specs": [
+        "Set of three nesting materials: waxed walnut, polished brass, chemically etched aluminum",
+        "Optimized CNC toolpaths minimizing tool marks and post-processing",
+        "Precision nesting geometry across dissimilar materials",
+        "Dual-finish aluminum combining chemically matte interior with polished rim"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/stackable-coasters/01-walnut.jpg", "caption": "Waxed walnut CNC-milled coaster" },
+        { "type": "image", "src": "assets/projects/stackable-coasters/02-brass.jpg", "caption": "Polished solid brass CNC-milled coaster" },
+        { "type": "image", "src": "assets/projects/stackable-coasters/03-aluminum.jpg", "caption": "Chemically textured interior & polished exterior aluminum coaster" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "ring-and-ring-box",
+      "title": "Ring & Ring Box",
+      "credit": "DIFFICULT MEDIA",
+      "category": "product-design",
+      "subcategory": "CNC Woodwork",
+      "subtitle": "wenge | aluminum",
+      "role": "designed & CNC milled",
+      "tags": ["CNC Milling", "Woodworking", "Product Design", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Solid-block CNC-milled Wenge ring box concealing a matching Wenge-and-aluminum friction-fit ring inside a seamless closed form.",
+      "description": "Part of a series of wooden boxes CNC milled from solid blocks, this ring box was cut from a solid block of Wenge wood and includes a CNC-milled ring—also made of Wenge—with a friction-fit aluminum overlay. When closed, the box reads as a seamless solid block. The exterior is engraved with a frame pattern accentuated with darker stain, the interior compartment is painted matte black, and the piece is hand-finished with wax.",
+      "specs": [
+        "CNC milled from a single solid block of Wenge wood",
+        "Includes matching CNC-milled Wenge ring with friction-fit aluminum overlay",
+        "Seamless closed-block geometry with engraved exterior frame motif",
+        "Painted black interior compartment and hand-rubbed wax finish"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/ring-and-ring-box/01-open-box.jpg", "caption": "Open Wenge ring box revealing matching aluminum-inlaid Wenge ring" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "blackened-series",
+      "title": "Blackened Series",
+      "credit": "DIFFICULT MEDIA",
+      "category": "product-design",
+      "subcategory": "Hand-Tooled Housewares",
+      "subtitle": "blackened recycled steel",
+      "role": "designed & handmade",
+      "tags": ["Metalwork", "Blacksmithing", "Housewares", "Recycled Steel", "Difficult Media"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Collection of minimalist housewares hand-tooled from found scrap steel using controlled oxide-boiling and oil-quench blackening finishes.",
+      "description": "The Blackened Series is a collection of housewares—ranging from candlesticks and candle snuffers to bowls, incense holders, hooks, and drawer pulls—hand-tooled from found scrap steel with designs prioritizing simplicity and function. Two blackening methods were employed: controlled rusting followed by boiling to yield a textured matte black oxide finish, and heating the steel before oil quenching for a smoother, glossier surface. Both processes create durable, corrosion-resistant finishes reminiscent of traditional wrought iron.",
+      "specs": [
+        "Hand-tooled from found & recycled scrap steel",
+        "Includes candlesticks, candle holders, drawer pulls, dishes, snuffer, and wall hooks",
+        "Two corrosion-resistant finishes: boiled black oxide (matte) & oil-quenched (glossy)",
+        "Visual character inspired by utilitarian wrought iron"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/blackened-series/01-candlesticks.jpg", "caption": "Pair of tripod taper candlesticks in blackened steel" },
+        { "type": "image", "src": "assets/projects/blackened-series/02-candle-holder.jpg", "caption": "Banded pillar candle holder" },
+        { "type": "image", "src": "assets/projects/blackened-series/03-drawer-pulls.jpg", "caption": "Hand-formed blackened steel drawer pulls" },
+        { "type": "image", "src": "assets/projects/blackened-series/04-bowl-small.jpg", "caption": "Deep hand-dished matte oxide vessel" },
+        { "type": "image", "src": "assets/projects/blackened-series/05-bowl-wide.jpg", "caption": "Wide forged catchall bowl" },
+        { "type": "image", "src": "assets/projects/blackened-series/06-incense-dish.jpg", "caption": "Compact blackened incense & palo santo dish" },
+        { "type": "image", "src": "assets/projects/blackened-series/07-candle-snuffer.jpg", "caption": "Long-reach forged steel candle snuffer" },
+        { "type": "image", "src": "assets/projects/blackened-series/08-hook.jpg", "caption": "Hand-bent wall hook" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "concept-bicycle-i",
+      "title": "Concept Bicycle I",
+      "credit": "CARL BURGIN",
+      "category": "mechanical-engineering",
+      "subcategory": "Custom Lowrider Bicycle",
+      "subtitle": "found materials and hardware",
+      "role": "design & fabrication",
+      "tags": ["Welding", "Mechanical Design", "Bicycle Fabrication", "Reclaimed Steel"],
+      "featured": true,
+      "darkBackdrop": true,
+      "summary": "Reclaimed-steel lowrider road bicycle with lever-actuated gas-piston drop suspension, decoupled tie-rod steering, and kickstand-free balancing pipes.",
+      "description": "A fully custom lowrider road bicycle with integrated floating fenders and a frame fabricated entirely from reclaimed bicycles and metal scrap. Ride height is adjusted via a lever-actuated gas piston integrated into the front suspension, allowing the bike to lower fully to the ground when parked. The front fork and wheel assembly are mechanically decoupled from the head tube and handlebars, with steering handled through tie rods that maintain full control while changing ride height. When lowered, integrated balancing pipes allow the bicycle to stand upright without a kickstand. Inspired by Brazilian Bicicleta Rebaixada culture and American stretched 26-inch lowrider bicycles.",
+      "specs": [
+        "Frame fabricated 100% from reclaimed bicycles and metal scrap",
+        "Lever-actuated gas piston adjustable front drop suspension",
+        "Mechanically decoupled front fork with tie-rod steering geometry",
+        "Integrated floating fenders & kickstand-free lower balancing pipes",
+        "Influenced by Brazilian Bicicleta Rebaixada & American 26\" lowrider culture"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/concept-bicycle-i/01-side-profile.jpg", "caption": "Side profile of Concept Bicycle I showing floating fenders and decoupled steering geometry" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "concept-creature-trike",
+      "title": "Concept Creature Trike",
+      "credit": "CARL BURGIN",
+      "category": "mechanical-engineering",
+      "subcategory": "Experimental Electric Trike",
+      "subtitle": "automotive suspension & hinged chassis experiment",
+      "role": "design & fabrication",
+      "tags": ["Mechanical Design", "Suspension", "Electric Vehicle", "Welding"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Electric hub-driven trike with automotive independent front suspension, gas-piston hinged chassis, and pivoting steering linkage.",
+      "description": "The Creature Trike is a creative experiment exploring suspension systems more commonly found in automobiles than in bicycles or motorcycles. It features independent front suspension and a chassis that hinges near the middle, controlled by a gas piston, dramatically changing the trike's shape, stance, and ride height. This articulation required the steering mechanism to pivot with the chassis to maintain a vertical wheel pivot throughout its range of motion. Powered by a single rear-wheel in-hub motor and constructed primarily from recycled bicycle, gardening, and exercise equipment.",
+      "specs": [
+        "Automotive-style independent front suspension (IFS)",
+        "Gas-piston actuated mid-hinged articulating chassis",
+        "Chassis-pivoting steering linkage maintaining vertical wheel axis",
+        "Rear in-hub electric motor drive",
+        "Built from recycled bicycles, gardening tools, and exercise equipment"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/concept-creature-trike/01-front-wide.jpg", "caption": "Front stance showing wide independent front suspension track" },
+        { "type": "image", "src": "assets/projects/concept-creature-trike/02-three-quarter.jpg", "caption": "Three-quarter view showing hinged mid-frame and handlebars" },
+        { "type": "image", "src": "assets/projects/concept-creature-trike/03-top-handlebars.jpg", "caption": "Overhead detail of front suspension linkage and steering pivot" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "dethrat",
+      "title": "DETHRAT",
+      "credit": "CARL BURGIN",
+      "category": "mechanical-engineering",
+      "subcategory": "Custom Electric Chopper",
+      "subtitle": "found materials and hardware",
+      "role": "design & fabrication",
+      "tags": ["Electric Vehicle", "Welding", "Chopper", "Reclaimed Steel"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Iterative 48V rear-hub electric chopper fabricated from a reclaimed stationary exercise bike frame and scrap metal.",
+      "description": "The DETHRAT is a fully custom electric chopper fabricated entirely from reclaimed bicycles and metal scrap. The frame originated from part of a stationary exercise bike and was developed iteratively through hands-on experimentation. Powered by a 48V rear-wheel hub motor, the DETHRAT remains an ongoing living project, continuously ridden and refined.",
+      "specs": [
+        "48V rear-wheel electric hub motor drivetrain",
+        "Chassis built around a reclaimed stationary exercise bike frame",
+        "Extended custom chopper fork fabricated from scrap steel",
+        "Ongoing iterative build continuously ridden and improved"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/dethrat/01-side-profile.jpg", "caption": "Outdoor side profile showing extended rake and 48V hub drive" },
+        { "type": "image", "src": "assets/projects/dethrat/02-studio-angle-1.jpg", "caption": "Studio view of raw steel frame geometry" },
+        { "type": "image", "src": "assets/projects/dethrat/03-studio-angle-2.jpg", "caption": "Front three-quarter view highlighting custom fork and ape-hanger bars" }
+      ],
+      "videoDemo": null
+    },
+    {
+      "slug": "agies-balance-bike",
+      "title": "Agie's Balance Bike",
+      "credit": "CARL BURGIN",
+      "category": "mechanical-engineering",
+      "subcategory": "Custom Lowrider Balance Bike",
+      "subtitle": "found materials and hardware",
+      "role": "design & fabrication",
+      "tags": ["Bicycle Fabrication", "Welding", "Paint & Finish", "Custom Build"],
+      "featured": false,
+      "darkBackdrop": false,
+      "summary": "Custom scratch-fabricated lowrider balance bike featuring handmade fork, seagull handlebars, fenders, banana seat, and sissy bar.",
+      "description": "Agie's Balance Bike is a custom lowrider balance bike built for Carl's lifelong best friend's first daughter. The front fork, seagull handlebars, fenders, banana seat, and sissy bar were all fabricated from scratch, and the frame was fully customized and converted from a crank-driven bicycle into a balance bike.",
+      "specs": [
+        "Converted from crank-driven frame to custom lowrider balance bike",
+        "Scratch-fabricated front fork, seagull handlebars, and curved fenders",
+        "Custom upholstered banana seat and chrome-style sissy bar",
+        "Custom coral-pink painted finish"
+      ],
+      "media": [
+        { "type": "image", "src": "assets/projects/agies-balance-bike/01-side-profile.jpg", "caption": "Side profile of finished lowrider balance bike" },
+        { "type": "image", "src": "assets/projects/agies-balance-bike/02-rear-view.jpg", "caption": "Rear view showing sissy bar, banana seat, and fender alignment" },
+        { "type": "image", "src": "assets/projects/agies-balance-bike/03-handlebars-top.jpg", "caption": "Top view of custom-fabricated seagull handlebars" }
+      ],
+      "videoDemo": null
+    }
+  ]
+}

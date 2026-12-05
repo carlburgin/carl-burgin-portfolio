@@ -1,0 +1,99 @@
+/* ==========================================================================
+   DESIGN TOKENS — CARL MADISON BURGIN PORTFOLIO
+   Extracted directly from CMB_Resume_Portfolio_120226 (RAST).pdf
+   ========================================================================== */
+
+:root {
+  /* Signature 6-Swatch Palette (Left to Right from Header Bar) */
+  --swatch-charcoal: #333333;
+  --swatch-terracotta: #D46C42;
+  --swatch-sage: #BBCEB5;
+  --swatch-blue: #A5C6D1;
+  --swatch-sand: #F7DCC6;
+  --swatch-mist: #F6F3F5;
+
+  /* Exact Structural Rule Color from PDF */
+  --swatch-copper: #BF6B3F;
+
+  /* Light Theme (Default — Gallery White) */
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #F6F3F5;
+  --bg-surface-hover: #EFEAEC;
+  --bg-card-dark: #111112;
+  --bg-header: rgba(255, 255, 255, 0.94);
+
+  --text-primary: #2C2C2C;
+  --text-body: #555759;
+  --text-muted: #808284;
+  --text-inverse: #FFFFFF;
+
+  --rule-accent: #BF6B3F;
+  --rule-subtle: #E6E3E5;
+  --accent-primary: #D46C42;
+  --accent-primary-hover: #B85730;
+
+  /* Discipline Pill Tints */
+  --tint-terracotta: rgba(212, 108, 66, 0.14);
+  --tint-sage: rgba(187, 206, 181, 0.38);
+  --tint-blue: rgba(165, 198, 209, 0.34);
+  --tint-sand: rgba(247, 220, 198, 0.55);
+  --tint-charcoal: rgba(51, 51, 51, 0.08);
+
+  /* Typography — Jost (Paul Renner / Bauhaus Futura Geometric Revival) */
+  --font-sans: 'Jost', 'Futura', 'Century Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 0.975rem;   /* 15.6px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.375rem;     /* 22px */
+  --text-xl: 1.875rem;     /* 30px */
+  --text-2xl: 2.35rem;     /* 37.6px */
+
+  /* Tracking */
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.12em;
+
+  /* Layout & Spacing */
+  --max-width: 1180px;
+  --gutter: 12px;
+  --section-gap: 4.25rem;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+  --dur-slow: 480ms;
+
+  /* Elevation */
+  --shadow-lightbox: 0 24px 64px rgba(0, 0, 0, 0.45);
+}
+
+/* Optional Dark Theme — Warm Gallery Charcoal */
+[data-theme="dark"] {
+  --bg-canvas: #151516;
+  --bg-surface: #1F1F21;
+  --bg-surface-hover: #28282B;
+  --bg-card-dark: #0C0C0D;
+  --bg-header: rgba(21, 21, 22, 0.93);
+
+  --text-primary: #F3F0F1;
+  --text-body: #C4C6C8;
+  --text-muted: #919396;
+  --text-inverse: #151516;
+
+  --rule-accent: #D46C42;
+  --rule-subtle: #2E2E31;
+  --accent-primary: #DF7B52;
+  --accent-primary-hover: #EC936E;
+
+  --tint-terracotta: rgba(212, 108, 66, 0.22);
+  --tint-sage: rgba(187, 206, 181, 0.18);
+  --tint-blue: rgba(165, 198, 209, 0.2);
+  --tint-sand: rgba(247, 220, 198, 0.18);
+  --tint-charcoal: rgba(255, 255, 255, 0.1);
+}

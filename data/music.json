@@ -1,0 +1,256 @@
+{
+  "sections": [
+    {
+      "id": "solo",
+      "title": "Solo Musical Work",
+      "processMeta": "composition / production"
+    },
+    {
+      "id": "collaborations",
+      "title": "Collaborations",
+      "processMeta": "composition / production / performance / curation"
+    },
+    {
+      "id": "engineering",
+      "title": "Audio Engineering, Production & Mastering",
+      "processMeta": "mixing / mastering / audio production"
+    },
+    {
+      "id": "mixes",
+      "title": "Mixes",
+      "processMeta": "additional composition / production / curation"
+    }
+  ],
+  "releases": [
+    {
+      "id": "with-mystic-function",
+      "section": "solo",
+      "title": "With Mystic Function",
+      "artist": "SAHY UHNS",
+      "format": "unreleased",
+      "roles": ["composition & production"],
+      "roleTags": ["Composition", "Production"],
+      "label": "Difficult Media",
+      "year": "202?",
+      "unreleased": true,
+      "cover": null,
+      "listenUrl": "https://sahyuhns.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "courtship-dances",
+      "section": "solo",
+      "title": "Courtship Dances",
+      "artist": "SAHY UHNS",
+      "format": "digital download / cd",
+      "roles": ["composition & production", "cover art design"],
+      "roleTags": ["Composition", "Production", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2014",
+      "unreleased": false,
+      "cover": "assets/music/courtship-dances.jpg",
+      "listenUrl": "https://sahyuhns.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "an-intolerant-disdain",
+      "section": "solo",
+      "title": "An Intolerant Disdain of Underlings",
+      "artist": "SAHY UHNS",
+      "format": "digital / cd & photo book",
+      "roles": ["composition & production", "cover art & booklet design"],
+      "roleTags": ["Composition", "Production", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2011",
+      "unreleased": false,
+      "cover": "assets/music/an-intolerant-disdain.jpg",
+      "listenUrl": "https://sahyuhns.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "proximity-one",
+      "section": "collaborations",
+      "title": "Proximity One: Narrative of a City",
+      "artist": "VARIOUS ARTISTS",
+      "format": "compilation curator | track: \"Fire Music\"",
+      "roles": ["compilation curation", "composition & production", "cover art design"],
+      "roleTags": ["Curation", "Composition", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2010",
+      "unreleased": false,
+      "cover": "assets/music/proximity-one.jpg",
+      "listenUrl": "https://proximalrecords.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "swap-meet",
+      "section": "collaborations",
+      "title": "Swap Meet Volume One & Two",
+      "artist": "SAHY UHNS & WAKE",
+      "format": "collaboration mixtape",
+      "roles": ["collaboration", "cover art design"],
+      "roleTags": ["Composition", "Production", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2013 – 2015",
+      "unreleased": false,
+      "cover": "assets/music/swap-meet.jpg",
+      "listenUrl": "https://proximalrecords.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "hearts-reflections",
+      "section": "collaborations",
+      "title": "Heart's Reflections",
+      "artist": "WADADA LEO SMITH'S ORGANIC",
+      "format": "album",
+      "roles": ["contributed live electronics"],
+      "roleTags": ["Live Electronics"],
+      "label": "Cuneiform Records",
+      "year": "2011",
+      "unreleased": false,
+      "cover": "assets/music/hearts-reflections.jpg",
+      "listenUrl": "https://open.spotify.com/search/Wadada%20Leo%20Smith%20Hearts%20Reflections",
+      "embed": null
+    },
+    {
+      "id": "timez-are-weird",
+      "section": "collaborations",
+      "title": "Timez Are Weird These Nights (The Remixes)",
+      "artist": "THEOPHILUS LONDON",
+      "format": "remix compilation — \"One Last Time (Sahy Uhns Remix)\"",
+      "roles": ["remix & production"],
+      "roleTags": ["Remix", "Production"],
+      "label": "Warner Bros. Records",
+      "year": "2012",
+      "unreleased": false,
+      "cover": "assets/music/timez-are-weird.jpg",
+      "listenUrl": "https://open.spotify.com/search/Theophilus%20London%20One%20Last%20Time%20Sahy%20Uhns",
+      "embed": null
+    },
+    {
+      "id": "beat-stew",
+      "section": "collaborations",
+      "title": "Beat Stew Volume One – Five",
+      "artist": "VARIOUS ARTISTS",
+      "format": "mixtape series",
+      "roles": ["curator and creator", "cover art design"],
+      "roleTags": ["Curation", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2009 – 2013",
+      "unreleased": false,
+      "cover": "assets/music/beat-stew.jpg",
+      "listenUrl": "https://proximalrecords.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "pop-massacre",
+      "section": "collaborations",
+      "title": "Pop Massacre",
+      "artist": "VARIOUS ARTISTS",
+      "format": "compilation — \"Piece Of Me (Sahy Uhns Remix)\"",
+      "roles": ["remix & production"],
+      "roleTags": ["Remix", "Production"],
+      "label": "Friends of Friends Music",
+      "year": "2010",
+      "unreleased": false,
+      "cover": "assets/music/pop-massacre.jpg",
+      "listenUrl": "https://open.spotify.com/search/Pop%20Massacre%20Sahy%20Uhns",
+      "embed": null
+    },
+    {
+      "id": "step-in-step-out",
+      "section": "engineering",
+      "title": "Step In, Step Out",
+      "artist": "DETRA",
+      "format": "release",
+      "roles": ["mixing and mastering"],
+      "roleTags": ["Mixing & Mastering"],
+      "label": "",
+      "year": "2022",
+      "unreleased": false,
+      "cover": "assets/music/step-in-step-out.jpg",
+      "listenUrl": "",
+      "embed": null
+    },
+    {
+      "id": "slug-dreams",
+      "section": "engineering",
+      "title": "Slug Dreams",
+      "artist": "DOLLY DIRTBAG",
+      "format": "release",
+      "roles": ["mixing and mastering"],
+      "roleTags": ["Mixing & Mastering"],
+      "label": "",
+      "year": "2021",
+      "unreleased": false,
+      "cover": "assets/music/slug-dreams.jpg",
+      "listenUrl": "",
+      "embed": null
+    },
+    {
+      "id": "ecru-haze",
+      "section": "mixes",
+      "title": "Ecru Haze",
+      "artist": "VARIOUS ARTISTS",
+      "format": "mix",
+      "roles": ["mixing, remixing and mastering", "cover art design"],
+      "roleTags": ["Mixing & Mastering", "Remix", "Cover Art"],
+      "label": "Self Release",
+      "year": "2013",
+      "unreleased": false,
+      "cover": "assets/music/ecru-haze.jpg",
+      "listenUrl": "https://sahyuhns.bandcamp.com",
+      "embed": null
+    },
+    {
+      "id": "old-sht",
+      "section": "mixes",
+      "title": "Old Sh*t",
+      "artist": "WAKE",
+      "format": "mix",
+      "roles": ["curating, mixing and mastering", "cover art design"],
+      "roleTags": ["Curation", "Mixing & Mastering", "Cover Art"],
+      "label": "Proximal Records",
+      "year": "2013",
+      "unreleased": false,
+      "cover": "assets/music/old-sht.jpg",
+      "listenUrl": "https://proximalrecords.bandcamp.com",
+      "embed": null
+    }
+  ],
+  "featuredEmbeds": [
+    {
+      "title": "Sahy Uhns on Bandcamp",
+      "subtitle": "Solo releases, mixes & Difficult Media / Proximal catalog",
+      "url": "https://sahyuhns.bandcamp.com",
+      "platform": "Bandcamp",
+      "iframeSrc": ""
+    },
+    {
+      "title": "Proximal Records Archive",
+      "subtitle": "Electronic music label founded & curated by Carl Burgin (2009–2018)",
+      "url": "https://proximalrecords.bandcamp.com",
+      "platform": "Bandcamp",
+      "iframeSrc": ""
+    },
+    {
+      "title": "Sahy Uhns on Spotify",
+      "subtitle": "Streaming discography & remixes",
+      "url": "https://open.spotify.com/search/Sahy%20Uhns",
+      "platform": "Spotify",
+      "iframeSrc": ""
+    }
+  ],
+  "artistsPerformedWith": [
+    "TOKiMONSTA",
+    "DJEMBA DJEMBA",
+    "Sepalcure (Machinedrum, Braille)",
+    "Mount Kimbie",
+    "Shlohmo",
+    "Clark",
+    "Baths",
+    "Daedelus",
+    "Strangeloop",
+    "Simon Muschinsky (When Saints Go Machine)"
+  ]
+}
